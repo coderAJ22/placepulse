@@ -1,4 +1,4 @@
-# PlacePulse
+# Goapulse
 
 > **Experience the place. Understand the place. Improve the place.**
 
